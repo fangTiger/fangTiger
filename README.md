@@ -6,95 +6,92 @@
   </picture>
 </div>
 
-<br>
-
 <div align="center">
-  <img src="assets/captain-mark.svg" alt="Captain 品牌标志" width="112">
 
-  <h1>CAPTAIN // FANGTIGER</h1>
-  <p><strong>AI × WEB3 BUILDER</strong></p>
-  <p>构建智能体、链上预测产品与可复用的 AI 开发工作流。</p>
-  <p>Binance AI 竞赛获奖 · Arc Builder · 香港</p>
-  <p>
-    <a href="https://www.captain-dock.xyz/">个人网站</a> ·
-    <a href="https://github.com/fangTiger?tab=repositories">全部仓库</a> ·
-    <a href="https://x.com/mycndota">X / @mycndota</a>
-  </p>
+**中文** · [English](README.en.md)
+
+独立开发者，做能打开、能玩、能验证的小产品。<br>
+从界面、核心循环一直做到底下的链上结算。
+
+[个人网站](https://www.captain-dock.xyz/) · [X @mycndota](https://x.com/mycndota) · [LinkedIn](https://www.linkedin.com/in/lao-shugen-0aa058349/)
+
+`9 个产品` · `2026.06 — 11` · `5 个已上 Arc 主网`
+
 </div>
 
-### 最新作品
+---
 
-<p align="center">
-  <a href="https://mars-roadster.vercel.app/">
-    <img src="assets/card-mars-roadster.svg" alt="Mars Roadster：实时 3D 推进器超跑，驾驶、升空与多视角镜头" width="100%">
-  </a>
-</p>
+## 最新 · Arc Night Match
 
-**[新作 · Mars Roadster · 立即驾驶 ↗](https://mars-roadster.vercel.app/)** — 从沙漠公路开进太空的实时 3D 驾驶游戏：推进器升空、空中翻滚、轨道再入，自由切换驾驶镜头。Built with Arc Studio + Claude Code。
+<a href="https://arc-football.vercel.app">
+  <img src="assets/shots/arc-night-match.webp" alt="Arc Night Match：3D 夜场球赛，每一次传球都是 Arc 主网上的真实 USDC 转账" width="100%">
+</a>
 
-### 近期上线 · Arc 主网
+**Arc 主网上的真实 USDC 转账，演成一场不会停的 3D 夜场足球赛。**
 
-两款产品均已在 Arc 主网上线：从三易解读到像素悬赏挑战，以 USDC 连接体验与链上结算。
+Arc 大约每半秒出一个块，几乎每个块里都有 USDC 在动。每 3 秒读一次公共 RPC：每轮最大的 3 笔转账变成传球、抢断和射门，其余每一笔点亮看台上的一个座位。地址末位奇偶分队，倒数 2–7 位取模 11 决定 4-3-3 站位。点开任意一次动作，能看到 6 位小数的金额、区块、From/To、以 USDC 支付的手续费，以及这笔转账**为什么**变成了这个动作。
 
-<p align="center">
-  <a href="https://github.com/fangTiger/yarrow">
-    <img src="assets/card-yarrow.svg" alt="Yarrow · 三易：三流派解读与可复算起卦，Arc 主网已上线" width="48%">
-  </a>
-  <a href="https://github.com/fangTiger/bounty-dungeon">
-    <img src="assets/card-bounty-dungeon.svg" alt="Bounty Dungeon：像素挑战与 USDC 悬赏，Arc 主网已上线" width="48%">
-  </a>
-</p>
+> 个人实验，非 Arc 或 Circle 官方产品。只读公开链上数据，不连钱包、不签名、不交易、不投注。
 
-| 产品 | 简介 | 体验 / 源码 |
+[▶ 看实时比赛](https://arc-football.vercel.app) · [源码](https://github.com/fangTiger/arc-football)
+
+---
+
+## 已上 Arc 主网
+
+<table>
+<tr>
+<td width="50%">
+  <a href="https://mars-roadster.vercel.app"><img src="assets/shots/mars-roadster.webp" alt="Mars Roadster：推进器超跑冲出大气层，轨道高度 186 公里"></a>
+  <br><b>Mars Roadster · 离地</b><br>
+  三条赛道计时赛、多人道具赛，按住推进器从沙漠公路冲上太空轨道。跑进资格线可铸造不可转让的首圈纪念 NFT，手续费以 USDC 支付；<b>游戏本体无需钱包</b>。
+  <br><sub><a href="https://mars-roadster.vercel.app">试玩</a> · <a href="https://github.com/fangTiger/roadster-liftoff">源码</a></sub>
+</td>
+<td width="50%">
+  <a href="https://yarrow-six.vercel.app"><img src="assets/shots/yarrow.webp" alt="Yarrow 三易：易经与八字解读，支持在浏览器复算验证"></a>
+  <br><b>Yarrow · 三易</b><br>
+  易经、八字与起名解读，三个流派并列给出不同判断。每次解读支付 0.05 USDC，卦象由支付之后产生的 Arc 区块哈希推导——<b>任何人都能重算你的卦，Yarrow 自己也左右不了结果</b>。
+  <br><sub><a href="https://yarrow-six.vercel.app">试玩</a> · <a href="https://github.com/fangTiger/yarrow">源码</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%">
+  <a href="https://bounty-dungeon.vercel.app"><img src="assets/shots/bounty-dungeon.webp" alt="Bounty Dungeon：像素地牢悬赏，Arc 主网 USDC 结算"></a>
+  <br><b>Bounty Dungeon</b><br>
+  同一种子的像素 roguelike。玩家挂出 USDC 悬赏，24 小时内首位超分者由合约直接付款，无人超分则到期退回。成绩经服务器重放验证并签名，合约托管结算。<b>不连钱包也能以访客身份玩</b>。
+  <br><sub><a href="https://bounty-dungeon.vercel.app">试玩</a> · <a href="https://github.com/fangTiger/bounty-dungeon">源码</a></sub>
+</td>
+<td width="50%">
+  <a href="https://arc-signal-ledger.vercel.app"><img src="assets/shots/signal-ledger.webp" alt="SIGNAL/LEDGER：加密市场研究终端，预算、来源与收据全程可查"></a>
+  <br><b>SIGNAL/LEDGER</b><br>
+  加密市场研究终端。先给研究代理一笔固定 USDC 预算，再由它决定调用哪些付费数据源；每一次调用、每一笔预算变动、每一张收据都写进可审计的台账。<b>先看成本，再看结论</b>。
+  <br><sub><a href="https://arc-signal-ledger.vercel.app">试玩</a> · <a href="https://github.com/fangTiger/arc-lepton">源码</a></sub>
+</td>
+</tr>
+</table>
+
+---
+
+## 其他作品
+
+| 产品 | 做什么 | 阶段 |
 | --- | --- | --- |
-| Yarrow · 三易 | 易经、八字与起名解读，三流派交叉解读，支持 USDC 支付；易经以 Arc 区块哈希起卦，可在浏览器复算验证。 | [体验](https://yarrow-six.vercel.app) · [源码](https://github.com/fangTiger/yarrow) |
-| Bounty Dungeon | 同一种子的像素 roguelike 挑战：玩家发起 USDC 悬赏，24 小时内首位超分者由合约领取奖金，无人超分到期可退；成绩由服务器重放验证并签名，合约托管结算。 | [体验](https://bounty-dungeon.vercel.app) · [源码](https://github.com/fangTiger/bounty-dungeon) |
+| [Arc-tist Banner](https://fangtiger.github.io/arc-tist-banner/) | 社区身份 banner 工作室：Chapter 标识、天际线图层与 X 资料页预览，导出单文件可离线使用。 | 公开可用 |
+| [HADRON](https://arc-hadron.vercel.app/) | 链上资产发行、订单簿与 USDC 结算实验：发出资产，看市场给它定价。 | Arc 测试网 |
+| [Rialo Captain](https://captain-rialo.vercel.app/login) | 航班延误保障：从监测、触发、取证到自动理赔，把中断变成一条可解释的处置路径。 | 演示 |
+| [ArcPredict](https://web-arcpredict.vercel.app/) | 加密价格与事件预测市场，含 AI Lens 概率参考、数据源插件与挑战窗口。 | Arc 测试网 |
 
-### 精选作品
+<sub>更早的原型：<a href="https://github.com/fangTiger/Arc-Dungeon">Arc-Dungeon</a>（Bounty Dungeon 的测试网前身）、<a href="https://github.com/fangTiger/PredictArena">PredictArena</a>（智能体对决与链上结算）。</sub>
 
-从预测市场、智能体对决到像素地牢游戏，把 AI × Web3 想法做成可检查的产品原型；同时整理前端模板和 AI 编码工作流，复用开发过程中的经验。
+---
 
-<div align="center">
-  <a href="https://github.com/fangTiger/ArcPredict">
-    <img src="assets/card-arcpredict.svg" alt="ArcPredict：预测市场与 AI Lens 概率参考" width="31%">
-  </a>
-  <a href="https://github.com/fangTiger/PredictArena">
-    <img src="assets/card-predictarena.svg" alt="PredictArena：智能体对决与链上结算" width="31%">
-  </a>
-  <a href="https://github.com/fangTiger/Arc-Dungeon">
-    <img src="assets/card-arc-dungeon.svg" alt="ARC Dungeon：像素地牢与 Arc 测试网战绩" width="31%">
-  </a>
-</div>
+## 工具与模板
 
-<br>
+- **[web_demo](https://github.com/fangTiger/web_demo)** — 静态前端模板库，覆盖 Web3 产品、营销站、后台、电商与作品集。开发者可直接浏览，Agent 可从 [`catalog/templates.json`](https://github.com/fangTiger/web_demo/blob/main/catalog/templates.json) 筛选。
+- **[ai-config-templates](https://github.com/fangTiger/ai-config-templates)** — AI 编码工作流脚手架：OpenSpec 规范驱动、Claude / Codex / Gemini 协作与可切换的开发模式。
+
+---
 
 <div align="center">
-  <a href="https://github.com/fangTiger/web_demo">
-    <img src="assets/card-web-demo.svg" alt="web_demo：静态前端模板与可浏览目录" width="31%">
-  </a>
-  <a href="https://github.com/fangTiger/ai-config-templates">
-    <img src="assets/card-llm-template.svg" alt="ai-config-templates：OpenSpec 与 AI 编码工作流" width="31%">
-  </a>
+<sub>所有链接都是能直接打开的线上地址。每个产品在<a href="https://www.captain-dock.xyz/">个人网站</a>上都有一页，写明它做了什么、循环怎么闭合、哪些经过验证、边界在哪。</sub>
 </div>
-
-| 项目 | 做什么 | 当前阶段 |
-| --- | --- | --- |
-| [ArcPredict](https://github.com/fangTiger/ArcPredict) | 加密价格与事件预测市场，结合 AI Lens 概率参考、数据源插件和运营工具。 | Arc 测试网原型 |
-| [PredictArena](https://github.com/fangTiger/PredictArena) | 让预测方向相反的智能体对决，以 USDC 链上结算并记录收据与声誉。 | Arc 测试网演示 |
-| [ARC Dungeon](https://github.com/fangTiger/Arc-Dungeon) | 像素地牢探索与职业战斗，连接 EVM 钱包并发布测试网战绩；奖励、门票和皮肤为本地模拟资产。 | Arc 测试网游戏原型；真实钱包发布待验证，仓库代码待上传 |
-| [web_demo](https://github.com/fangTiger/web_demo) | 面向开发者与 Agent 的静态前端模板库，提供用途分类、可浏览预览与机器可读目录。 | 静态模板库 |
-| [ai-config-templates](https://github.com/fangTiger/ai-config-templates) | 将 OpenSpec 规范驱动、Claude / Codex / Gemini 协作与可切换的编码工作流装进项目。 | 可复用开发脚手架 |
-
-### 开发工具与资源
-
-**前端模板：** [web_demo](https://github.com/fangTiger/web_demo) 收录 Web3 产品、营销站、后台、电商与作品集等用途的静态模板。开发者可直接浏览；Agent 可从 [`catalog/templates.json`](https://github.com/fangTiger/web_demo/blob/main/catalog/templates.json) 开始筛选，再检查对应预览与来源。
-
-<a id="large-model-template"></a>
-
-**AI 编码工作流：** [ai-config-templates](https://github.com/fangTiger/ai-config-templates) 提供全局规则、项目配置和协作模式切换，让规范、实现与验证流程在不同项目中复用。
-
-### 联系我
-
-个人网站：[captain-dock.xyz](https://www.captain-dock.xyz/)<br>
-LinkedIn：[lao-shugen](https://www.linkedin.com/in/lao-shugen-0aa058349/)<br>
-X：[@mycndota](https://x.com/mycndota)
