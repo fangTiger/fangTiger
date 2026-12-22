@@ -17,25 +17,23 @@
 
 [个人网站](https://www.captain-dock.xyz/) · [X @mycndota](https://x.com/mycndota) · [LinkedIn](https://www.linkedin.com/in/lao-shugen-0aa058349/)
 
-`9 个产品` · `2026.06 — 11` · `5 个已上 Arc 主网`
-
 </div>
 
 ---
 
-## 最新 · Arc Night Match
+## 最新 · Night City
 
-<a href="https://arc-football.vercel.app">
-  <img src="assets/shots/arc-night-match.webp" alt="Arc Night Match：3D 夜场球赛，每一次传球都是 Arc 主网上的真实 USDC 转账" width="100%">
+<a href="https://nightcity.captain-dock.xyz/">
+  <img src="assets/shots/night-city.webp" alt="Night City：俯瞰 3D 夜间城市，中心是亮着灯的足球场" width="100%">
 </a>
 
-**Arc 主网上的真实 USDC 转账，演成一场不会停的 3D 夜场足球赛。**
+**一座 3D 夜间城市，中心是足球场。城里的活动由 Arc 主网上实时的 USDC 转账驱动。**
 
-Arc 大约每半秒出一个块，几乎每个块里都有 USDC 在动。每 3 秒读一次公共 RPC：每轮最大的 3 笔转账变成传球、抢断和射门，其余每一笔点亮看台上的一个座位。地址末位奇偶分队，倒数 2–7 位取模 11 决定 4-3-3 站位。点开任意一次动作，能看到 6 位小数的金额、区块、From/To、以 USDC 支付的手续费，以及这笔转账**为什么**变成了这个动作。
+每 6 秒读取一次 Arc 主网的 USDC 转账：每轮金额最大的 6 笔进入球场，变成传球、抢断和射门，其余的点亮看台座位。点开任意一笔，可以看到金额、区块、收发地址、手续费，以及它为什么对应这个动作。也可以输入任意 Arc 地址，查看它的队伍、位置和 USDC 往来；桌面端还能开车或飞行逛城，或回放最近最多一小时的动态。
 
 > 个人实验，非 Arc 或 Circle 官方产品。只读公开链上数据，不连钱包、不签名、不交易、不投注。
 
-[▶ 看实时比赛](https://arc-football.vercel.app) · [源码](https://github.com/fangTiger/arc-football)
+[▶ 打开看看](https://nightcity.captain-dock.xyz/) · [源码](https://github.com/fangTiger/arc-football)
 
 ---
 
@@ -58,8 +56,8 @@ Arc 大约每半秒出一个块，几乎每个块里都有 USDC 在动。每 3 �
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://bounty-dungeon.vercel.app"><img src="assets/shots/bounty-dungeon.webp" alt="Bounty Dungeon：像素地牢悬赏，Arc 主网 USDC 结算"></a>
-  <br><b>Bounty Dungeon</b><br>
+  <a href="https://bounty-dungeon.vercel.app"><img src="assets/shots/bounty-dungeon.webp" alt="ARC Dungeon：像素地牢悬赏，Arc 主网 USDC 结算"></a>
+  <br><b>ARC Dungeon</b><br>
   同一种子的像素 roguelike。玩家挂出 USDC 悬赏，24 小时内首位超分者由合约直接付款，无人超分则到期退回。成绩经服务器重放验证并签名，合约托管结算。<b>不连钱包也能以访客身份玩</b>。
   <br><sub><a href="https://bounty-dungeon.vercel.app">试玩</a> · <a href="https://github.com/fangTiger/bounty-dungeon">源码</a></sub>
 </td>
@@ -79,11 +77,9 @@ Arc 大约每半秒出一个块，几乎每个块里都有 USDC 在动。每 3 �
 | 产品 | 做什么 | 阶段 |
 | --- | --- | --- |
 | [Arc-tist Banner](https://fangtiger.github.io/arc-tist-banner/) | 社区身份 banner 工作室：Chapter 标识、天际线图层与 X 资料页预览，导出单文件可离线使用。 | 公开可用 |
-| [HADRON](https://arc-hadron.vercel.app/) | 链上资产发行、订单簿与 USDC 结算实验：发出资产，看市场给它定价。 | Arc 测试网 |
 | [Rialo Captain](https://captain-rialo.vercel.app/login) | 航班延误保障：从监测、触发、取证到自动理赔，把中断变成一条可解释的处置路径。 | 演示 |
-| [ArcPredict](https://web-arcpredict.vercel.app/) | 加密价格与事件预测市场，含 AI Lens 概率参考、数据源插件与挑战窗口。 | Arc 测试网 |
 
-<sub>更早的原型：<a href="https://github.com/fangTiger/Arc-Dungeon">Arc-Dungeon</a>（Bounty Dungeon 的测试网前身）、<a href="https://github.com/fangTiger/PredictArena">PredictArena</a>（智能体对决与链上结算）。</sub>
+<sub>更早的原型：<a href="https://github.com/fangTiger/Arc-Dungeon">Arc-Dungeon</a>（ARC Dungeon 早期的测试网版本）、<a href="https://github.com/fangTiger/PredictArena">PredictArena</a>（智能体对决与链上结算）。</sub>
 
 ---
 

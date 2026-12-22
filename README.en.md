@@ -17,25 +17,23 @@ the interface, the core loop, and the settlement underneath.
 
 [Website](https://www.captain-dock.xyz/) · [X @mycndota](https://x.com/mycndota) · [LinkedIn](https://www.linkedin.com/in/lao-shugen-0aa058349/)
 
-`9 products` · `Jun — Nov 2026` · `5 live on Arc mainnet`
-
 </div>
 
 ---
 
-## Newest · Arc Night Match
+## Newest · Night City
 
-<a href="https://arc-football.vercel.app">
-  <img src="assets/shots/arc-night-match.webp" alt="Arc Night Match: a 3D night football match where every pass is a real USDC transfer on Arc mainnet" width="100%">
+<a href="https://nightcity.captain-dock.xyz/">
+  <img src="assets/shots/night-city.webp" alt="Night City: aerial view of a 3D city at night with a lit football stadium at its center" width="100%">
 </a>
 
-**Live USDC transfers on Arc, played out as a 3D night football match that never stops.**
+**Live USDC transfers on Arc, played out as a 3D night city with a football stadium at its heart.**
 
-Arc produces a block about every half second, and USDC moves in almost every one of them. The app reads the public RPC every 3 seconds: the three largest transfers of each round become passes, steals and shots, and every other transfer lights up one seat in the stands. The last hex digit of an address picks the team; digits 2–7 from the end, mod 11, pick the position in a 4-3-3. Open any play and you get the full six-decimal amount, the block, From/To, the fee paid in USDC, and **why** that transfer became that play.
+It reads Arc mainnet USDC transfers every 6 seconds. The six largest of each round go onto the pitch as passes, steals and shots; the rest light up seats in the stands. Open any play to see the amount, block, From/To, the fee, and why that transfer became that play. You can also look up any Arc address to see its team, position and USDC counterparties, and on desktop drive or fly through the city, or replay up to the last hour.
 
 > Personal experiment, not an official Arc or Circle product. It reads public chain data only — no wallet, no signing, no transactions, no betting.
 
-[▶ Watch it live](https://arc-football.vercel.app) · [Source](https://github.com/fangTiger/arc-football)
+[▶ Open it](https://nightcity.captain-dock.xyz/) · [Source](https://github.com/fangTiger/arc-football)
 
 ---
 
@@ -58,8 +56,8 @@ Arc produces a block about every half second, and USDC moves in almost every one
 </tr>
 <tr>
 <td width="50%">
-  <a href="https://bounty-dungeon.vercel.app"><img src="assets/shots/bounty-dungeon.webp" alt="Bounty Dungeon: pixel roguelike bounties settled in USDC on Arc mainnet"></a>
-  <br><b>Bounty Dungeon</b><br>
+  <a href="https://bounty-dungeon.vercel.app"><img src="assets/shots/bounty-dungeon.webp" alt="ARC Dungeon: pixel roguelike bounties settled in USDC on Arc mainnet"></a>
+  <br><b>ARC Dungeon</b><br>
   A pixel roguelike run on a shared seed. Players post a USDC bounty; the first person to beat the target score within 24 hours is paid by the contract, and an unclaimed bounty refunds on expiry. Runs are replay-verified and signed server-side. <b>You can play as a guest without a wallet.</b>
   <br><sub><a href="https://bounty-dungeon.vercel.app">Play</a> · <a href="https://github.com/fangTiger/bounty-dungeon">Source</a></sub>
 </td>
@@ -79,11 +77,9 @@ Arc produces a block about every half second, and USDC moves in almost every one
 | Product | What it does | Stage |
 | --- | --- | --- |
 | [Arc-tist Banner](https://fangtiger.github.io/arc-tist-banner/) | A community banner studio: Chapter identity, skyline layers and X profile previews, exportable as a single offline file. | Public |
-| [HADRON](https://arc-hadron.vercel.app/) | Onchain asset issuance, an order book and USDC settlement: issue the asset, watch the market find its price. | Arc testnet |
 | [Rialo Captain](https://captain-rialo.vercel.app/login) | Flight-delay protection, from monitoring and trigger through evidence to automated settlement. | Demo |
-| [ArcPredict](https://web-arcpredict.vercel.app/) | Prediction markets for crypto prices and events, with an AI Lens probability reference, data-source plugins and a challenge window. | Arc testnet |
 
-<sub>Earlier prototypes: <a href="https://github.com/fangTiger/Arc-Dungeon">Arc-Dungeon</a> (the testnet predecessor of Bounty Dungeon) and <a href="https://github.com/fangTiger/PredictArena">PredictArena</a> (agents betting against each other with onchain settlement).</sub>
+<sub>Earlier prototypes: <a href="https://github.com/fangTiger/Arc-Dungeon">Arc-Dungeon</a> (the early testnet version of ARC Dungeon) and <a href="https://github.com/fangTiger/PredictArena">PredictArena</a> (agents betting against each other with onchain settlement).</sub>
 
 ---
 
