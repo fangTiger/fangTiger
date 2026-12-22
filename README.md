@@ -1,9 +1,11 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="CAPTAIN // FANGTIGER - AI × WEB3 BUILDER" src="assets/banner-dark.svg" width="100%">
-  </picture>
+  <a href="https://www.captain-dock.xyz/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/dock-zh-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/dock-zh-dark.webp">
+      <img alt="我是 Captain：大胡子船长站在码头上，旁边停着装满作品的小货船" src="assets/dock-zh-light.webp" width="100%">
+    </picture>
+  </a>
 </div>
 
 <div align="center">

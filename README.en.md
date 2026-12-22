@@ -1,9 +1,11 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="CAPTAIN // FANGTIGER - AI × WEB3 BUILDER" src="assets/banner-dark.svg" width="100%">
-  </picture>
+  <a href="https://www.captain-dock.xyz/">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/dock-en-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/dock-en-dark.webp">
+      <img alt="I’m Captain: a bearded captain on the pier beside a small cargo boat loaded with projects" src="assets/dock-en-light.webp" width="100%">
+    </picture>
+  </a>
 </div>
 
 <div align="center">
